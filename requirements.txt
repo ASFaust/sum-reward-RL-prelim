@@ -1,0 +1,9 @@
+# Python 3.11. Versions the results were produced with.
+torch==2.15.0
+jax==0.10.2
+jaxlib==0.10.2
+jax-cuda12-plugin==0.10.2  # GPU only (drop both cuda12 lines for CPU)
+jax-cuda12-pjrt==0.10.2  # GPU only
+pgx==2.6.0
+numpy==2.4.6
+PyYAML==6.0.4

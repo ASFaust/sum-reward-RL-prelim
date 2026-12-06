@@ -1,0 +1,17 @@
+# Settings shared by every row of the preliminary table. repro.py adds the per-cell overrides
+# (env, algorithm flags, H, h_norm, lr, update period, steps, seeds, eval interval, epsilon schedule).
+# Network: MinAtar conv net (conv 16 3x3 valid -> [features, phi(h)] -> FC 128 -> out, SiLU); 2048 overrides the encoder.
+encoder: conv
+enc_kwargs: {padding: 0, fc: false}
+head: action_out
+embedding_dim: 128
+# Default algorithm (ours); other rows override algo / flags.
+algo: regret
+target: online
+horizon_sampling: loguniform1
+reward_loss_weight: 0.0
+# Replay, optimisation, logging.
+buffer_capacity: 100000
+warmup_steps: 5000
+batch_size: 128
+log_every: 10000
